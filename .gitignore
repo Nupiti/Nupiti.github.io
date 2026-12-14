@@ -5,3 +5,6 @@ images/*
 files/*.docx
 files/thesis_and_reports/
 __pycache__/
+
+# Private working notes (journal material) - never published
+private/

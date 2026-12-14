@@ -13,6 +13,12 @@
     "An empty list is fine. The page says so gracefully and does not look broken.",
     "A blog with one post should look as deliberate as a blog with forty."
   ],
-
-  "posts": []
+  "posts": [
+    {
+      "title": "Do one hard thing",
+      "url": "posts/do-one-hard-thing.html",
+      "excerpt": "Why we should do hard things, when almost nothing in our lives asks us to any more.",
+      "kicker": "A letter"
+    }
+  ]
 }
