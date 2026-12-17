@@ -22,16 +22,6 @@
   ],
   "posts": [
     {
-      "title": "You are not the only one",
-      "url": "posts/you-are-not-the-only-one.html",
-      "kicker": "A letter",
-      "quote": "Three things I learned only recently, in case they reach you sooner than they reached me.",
-      "image": "mtn-26.jpg",
-      "imagePos": "center 72%",
-      "minutes": 3,
-      "cta": "Read the letter"
-    },
-    {
       "title": "Do one hard thing",
       "url": "posts/do-one-hard-thing.html",
       "kicker": "A letter",
@@ -39,6 +29,16 @@
       "image": "sea-09.jpg",
       "imagePos": "center 62%",
       "minutes": 5,
+      "cta": "Read the letter"
+    },
+    {
+      "title": "You are not the only one",
+      "url": "posts/you-are-not-the-only-one.html",
+      "kicker": "A letter",
+      "quote": "Three things I learned only recently, in case they reach you sooner than they reached me.",
+      "image": "mtn-26.jpg",
+      "imagePos": "center 72%",
+      "minutes": 3,
       "cta": "Read the letter"
     }
   ]
