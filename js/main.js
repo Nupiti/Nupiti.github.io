@@ -810,9 +810,17 @@
         return;
       }
       postsRoot.innerHTML = '<ul class="posts">' + posts.map(function (p) {
-        return '<li class="post-item"><a href="' + esc(p.url) + '"><h2>' + esc(p.title) + '</h2>' +
-          (p.excerpt ? '<p>' + esc(p.excerpt) + '</p>' : '') +
-          (p.kicker ? '<span class="meta">' + esc(p.kicker) + '</span>' : '') + '</a></li>';
+        var media = p.image ? '<span class="post-card__media"><img src="' + IMG + esc(small(p.image)) + '" srcset="' + esc(srcset(p.image)) + '" sizes="(min-width: 760px) 40vw, 100vw" alt="" loading="lazy"' +
+          (p.imagePos ? ' style="object-position:' + esc(p.imagePos) + '"' : '') + '></span>' : '';
+        return '<li class="post-card' + (p.image ? '' : ' post-card--plain') + '"><a href="' + esc(p.url) + '">' + media +
+          '<span class="post-card__body">' +
+          (p.kicker ? '<span class="post-card__kicker">' + esc(p.kicker) + '</span>' : '') +
+          '<h2>' + esc(p.title) + '</h2>' +
+          (p.quote ? '<span class="post-card__quote">' + esc(p.quote) + '</span>' : '') +
+          (p.excerpt ? '<span class="post-card__excerpt">' + esc(p.excerpt) + '</span>' : '') +
+          '<span class="post-card__more"><span class="post-card__cta">' + esc(p.cta || 'Read it') + '</span>' +
+          (p.minutes ? '<span class="post-card__min">' + esc(p.minutes) + ' min</span>' : '') + '</span>' +
+          '</span></a></li>';
       }).join('') + '</ul>';
     }).catch(function () { postsRoot.innerHTML = '<div class="empty-note">Nothing here yet.</div>'; });
   }

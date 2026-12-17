@@ -11,14 +11,35 @@
     "  3. Save.",
     "",
     "An empty list is fine. The page says so gracefully and does not look broken.",
-    "A blog with one post should look as deliberate as a blog with forty."
+    "A blog with one post should look as deliberate as a blog with forty.",
+    "",
+    "OPTIONAL, for a richer card on the Writing page:",
+    "  'image'    a photo from images/web/, e.g. 'sea-09.jpg'",
+    "  'imagePos' which part of the photo to show, e.g. 'center 60%'",
+    "  'quote'    one line from the piece that makes someone want to read it",
+    "  'minutes'  reading time",
+    "  'cta'      the link text, e.g. 'Read the letter'"
   ],
   "posts": [
     {
+      "title": "You are not the only one",
+      "url": "posts/you-are-not-the-only-one.html",
+      "kicker": "A letter",
+      "quote": "Three things I learned only recently, in case they reach you sooner than they reached me.",
+      "image": "mtn-26.jpg",
+      "imagePos": "center 72%",
+      "minutes": 3,
+      "cta": "Read the letter"
+    },
+    {
       "title": "Do one hard thing",
       "url": "posts/do-one-hard-thing.html",
-      "excerpt": "Why we should do hard things, when almost nothing in our lives asks us to any more.",
-      "kicker": "A letter"
+      "kicker": "A letter",
+      "quote": "Why do we do hard things at all, when almost nothing in our lives asks us to any more?",
+      "image": "sea-09.jpg",
+      "imagePos": "center 62%",
+      "minutes": 5,
+      "cta": "Read the letter"
     }
   ]
 }
