@@ -133,6 +133,9 @@ p:last-child { margin-bottom: 0; }
 
 .section { padding-block: var(--section-y); position: relative; }
 .section--tight  { padding-block: clamp(3rem, 6vw, 5rem); }
+/* no doubled gaps: the first section under a page head, and two plain sections in a row */
+.page-head:not(.page-head--visual) + .section { padding-top: clamp(2.5rem, 5vw, 4rem); }
+.section:not([class*="section--"]) + .section:not([class*="section--"]) { padding-top: 0; }
 .section--sunken { background: var(--bg-sunken); }
 .section--raised { background: var(--bg-raised); }
 .section--warm {
